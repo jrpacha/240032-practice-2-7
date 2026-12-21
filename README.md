@@ -1,4 +1,4 @@
-# 240032 Practices 2.7
+# 240032 Practice 2.7
 
 ### P2.7 - Thermal Equation with convection (small example)
 
